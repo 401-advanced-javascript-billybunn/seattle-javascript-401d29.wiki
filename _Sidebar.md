@@ -18,4 +18,4 @@
 [7]: https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Home/#week-7
 [8]: https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Home/#week-8
 [9]: https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Home/#week-9
-[10]: https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Home/#week-10
+[10]: #week-10
