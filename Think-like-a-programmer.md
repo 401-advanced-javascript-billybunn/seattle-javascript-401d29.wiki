@@ -9,7 +9,7 @@ Key steps in problem-solving:
 2. **Plan** the exact steps to solve the problem. Use pseudo code, comments, diagrams, etc.
 3. **Divide** the problem into smaller tasks. Do not try to tackle it all at once. Connect a series of *sub-solutions* to solve it.
 4. **If you get stuck**,
- * Debug. Go step-by-step through your solution and look for any errors.
- * Reassess. Take a step back and look at it from another perspective. Consider starting from scratch.
+  * Debug. Go step-by-step through your solution and look for any errors.
+  * Reassess. Take a step back and look at it from another perspective. Consider starting from scratch.
 
 **Practice, practice, practice**. If you want to be a good problem solver, solve lots of problems. Practice using your problem-solving framework often.
