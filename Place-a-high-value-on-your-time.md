@@ -1,4 +1,4 @@
-A summary of [Pretend Your Time is Worth $1,000/Hour and You’ll Become 100x More Productive by Anthony Moore](https://medium.com/swlh/pretend-your-time-is-worth-1-000-hour-and-youll-become-100x-more-productive-f04628bb3e6d)
+_A summary of [Pretend Your Time is Worth ,000/Hour and You’ll Become 100x More Productive by Anthony Moore](https://medium.com/swlh/pretend-your-time-is-worth-1-000-hour-and-youll-become-100x-more-productive-f04628bb3e6d)_
 
 ## Purpose
 Most value their time far less than it is worth. By placing a high value on your time, you can achieve *much* more in *much* less time.
