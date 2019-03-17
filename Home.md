@@ -1,8 +1,8 @@
-![Code Fellows logo](https://images.ctfassets.net/k428n7s2pxlu/6ILOKHfm9yM8KKMqG0KS2k/e98cb8ce901a1c929de944fd4a8f4b7d/blog-author-the-code-fellows-team.jpg)
-# _Code 401: Advanced Software Development in Full-Stack JavaScript_
+# ![CF](http://i.imgur.com/7v5ASc8.png) 401 Advanced Javascript Wiki
+
 Written and maintained by [Billy Bunn](https://github.com/BillyBunn), JavaScript developer and student at [Code Fellows](https://www.codefellows.org) in Seattle, WA.
 ## Purpose
-This wiki serves to document and process what I learn in my time at Code Fellows in the _Code 401: Advanced Javascript_ course. Below, pages are organized by general topic and the day's lecture.
+This wiki serves to document and process what I learn in my time at Code Fellows in the _Code 401: Advanced Software Development in Full-Stack JavaScript_ course. Below, pages are organized by general topic and the day's lecture.
 
 ## Pre-work
 *3/17/2019*
