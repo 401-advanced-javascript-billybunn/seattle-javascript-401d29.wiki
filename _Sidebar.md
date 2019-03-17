@@ -1,4 +1,4 @@
-### Topics by week:
+### Topics by Week:
 * [Pre-work](#pre-work)
 * [Week 1](#week-1)
 * [Week 2](#week-2)
