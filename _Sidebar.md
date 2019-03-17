@@ -1,5 +1,6 @@
 ### Topics by Week:
 * [Pre-work](#pre-work)
+  * [Engineering topics](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Engineering-Topics)
 * [Week 1](#week-1)
 * [Week 2](#week-2)
 * [Week 3](#week-3)
@@ -10,4 +11,3 @@
 * [Week 8](#week-8)
 * [Week 9](#week-9)
 * [Week 10](#week-10)
-
