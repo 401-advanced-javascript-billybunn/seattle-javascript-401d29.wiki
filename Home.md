@@ -12,66 +12,53 @@ Throughout this course, there are reading assignments covering to topics and too
 * [Engineering Topics](#)
 
 ### Week 1
-### Week 1
-### Week 1
-### Week 1
-### Week 1
-### Node Ecosystem
-### Classes, Inheritance, Functional Programming
-### Async
-### Buffers
----
-Week 2
-### HTTP and REST
-### Express
-### Data Modeling
-### API Server
----
-Week 3
-### Authentication
-### OAuth
-### Bearer Authorization
-### Access Control
----
-Week 4
-### Event Driven Applications
-### Event Driven Applications
-### Socket.io
-### Socket.io Namespaces and Rooms
----
-Week 5
-### Hash Tables
----
-Week 6
-### Component Based UI
-### React Testing and Deployment
-### Props and State
-### Component Composition
----
-Week 7
-### Application State
-### Dynamic Forms
-### Remote APIs
-### Remote CRUD
----
-Week 8
-### 
-### 
-### 
-### 
----
-Week 9
-### 
-### 
-### 
-### 
+* Node Ecosystem
+* Classes, Inheritance, Functional Programming
+* Async
+* Buffers
 
----
-Week 10
-### 
-### 
-### 
-### 
+### Week 2
+* HTTP and REST
+* Express
+* Data Modeling
+* API Server
+
+### Week 3
+* Authentication
+* OAuth
+* Bearer Authorization
+* Access Control
+
+### Week 4
+* Event Driven Applications
+* Event Driven Applications
+* Socket.io
+* Socket.io Namespaces and Rooms
+
+### Week 5
+* Hash Tables
+
+### Week 6
+* Component Based UI
+* React Testing and Deployment
+* Props and State
+* Component Composition
+
+### Week 7
+* Application State
+* Dynamic Forms
+* Remote APIs
+* Remote CRUD
+
+### Week 8
+
+
+### Week 9
+
+
+### Week 10
+
+
 
 ## Pre-work
 *3/17/2019*
