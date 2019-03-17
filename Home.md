@@ -8,21 +8,59 @@ This wiki serves to document and process what I learn in my final class at Code 
 Throughout this course, there are reading assignments covering to topics and tools relevant to the course content. To aide my learning/reading comprehension, I've created a short wiki page for each of these readings.
 
 ## Readings by Topic
+Week 1
 ### Node Ecosystem
 ### Classes, Inheritance, Functional Programming
 ### Async
 ### Buffers
 ---
+Week 2
 ### HTTP and REST
+### Express
+### Data Modeling
+### API Server
+---
+Week 3
+### Authentication
+### OAuth
+### Bearer Authorization
+### Access Control
+---
+Week 4
+### Event Driven Applications
+### Event Driven Applications
+### Socket.io
+### Socket.io Namespaces and Rooms
+---
+Week 5
+### Hash Tables
+---
+Week 6
+### Component Based UI
+### React Testing and Deployment
+### Props and State
+### Component Composition
+---
+Week 7
+### Application State
+### Dynamic Forms
+### Remote APIs
+### Remote CRUD
+---
+Week 8
 ### 
 ### 
 ### 
 ### 
+---
+Week 9
 ### 
 ### 
 ### 
 ### 
-### 
+
+---
+Week 10
 ### 
 ### 
 ### 
