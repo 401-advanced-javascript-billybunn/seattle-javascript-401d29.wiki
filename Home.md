@@ -25,4 +25,145 @@ This wiki serves to document and process what I learn in my time at Code Fellows
 *3/21/2019*
 
 ## Week 2
+### Class 01
+*3/18/2019*
+* Reading 1
+* Reading 2
+* Reading 3
 
+### Class 02
+*3/19/2019*
+
+### Class 03
+*3/20/2019*
+
+### Class 04
+*3/21/2019*
+
+## Week 3
+### Class 01
+*3/18/2019*
+* Reading 1
+* Reading 2
+* Reading 3
+
+### Class 02
+*3/19/2019*
+
+### Class 03
+*3/20/2019*
+
+### Class 04
+*3/21/2019*
+
+## Week 4
+### Class 01
+*3/18/2019*
+* Reading 1
+* Reading 2
+* Reading 3
+
+### Class 02
+*3/19/2019*
+
+### Class 03
+*3/20/2019*
+
+### Class 04
+*3/21/2019*
+
+## Week 5
+### Class 01
+*3/18/2019*
+* Reading 1
+* Reading 2
+* Reading 3
+
+### Class 02
+*3/19/2019*
+
+### Class 03
+*3/20/2019*
+
+### Class 04
+*3/21/2019*
+
+## Week 6
+### Class 01
+*3/18/2019*
+* Reading 1
+* Reading 2
+* Reading 3
+
+### Class 02
+*3/19/2019*
+
+### Class 03
+*3/20/2019*
+
+### Class 04
+*3/21/2019*
+
+## Week 7
+### Class 01
+*3/18/2019*
+* Reading 1
+* Reading 2
+* Reading 3
+
+### Class 02
+*3/19/2019*
+
+### Class 03
+*3/20/2019*
+
+### Class 04
+*3/21/2019*
+
+## Week 8
+### Class 01
+*3/18/2019*
+* Reading 1
+* Reading 2
+* Reading 3
+
+### Class 02
+*3/19/2019*
+
+### Class 03
+*3/20/2019*
+
+### Class 04
+*3/21/2019*
+
+## Week 9
+### Class 01
+*3/18/2019*
+* Reading 1
+* Reading 2
+* Reading 3
+
+### Class 02
+*3/19/2019*
+
+### Class 03
+*3/20/2019*
+
+### Class 04
+*3/21/2019*
+
+## Week 10
+### Class 01
+*3/18/2019*
+* Reading 1
+* Reading 2
+* Reading 3
+
+### Class 02
+*3/19/2019*
+
+### Class 03
+*3/20/2019*
+
+### Class 04
+*3/21/2019*
