@@ -1,3 +1,4 @@
+![Code Fellows logo](https://images.ctfassets.net/k428n7s2pxlu/6ILOKHfm9yM8KKMqG0KS2k/e98cb8ce901a1c929de944fd4a8f4b7d/blog-author-the-code-fellows-team.jpg)
 # _Code 401: Advanced Software Development in Full-Stack JavaScript_
 Written and maintained by [Billy Bunn](https://github.com/BillyBunn), JavaScript developer and student at [Code Fellows](https://www.codefellows.org) in Seattle, WA.
 ## Purpose
