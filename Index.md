@@ -1,3 +1,5 @@
+# _Code 401: Advanced Software Development in Full-Stack JavaScript_
+Written and maintained by [Billy Bunn](https://github.com/BillyBunn), JavaScript developer and student at [Code Fellows](https://www.codefellows.org) in Seattle, WA.
 ## Purpose
 This wiki serves to document and process what I learn in my time at Code Fellows in the _Code 401: Advanced Javascript_ course. Below, pages are organized by general topic and the day's lecture.
 
