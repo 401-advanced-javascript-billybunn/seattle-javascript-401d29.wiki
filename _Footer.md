@@ -1,1 +1,1 @@
-Here's a footer
+[Go back to the home page](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki)
