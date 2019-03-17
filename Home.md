@@ -2,7 +2,10 @@
 
 Written and maintained by [Billy Bunn](https://github.com/BillyBunn), JavaScript developer and student at [Code Fellows](https://www.codefellows.org) in Seattle, WA.
 ## Purpose
-This wiki serves to document and process what I learn in my time at Code Fellows in the _Code 401: Advanced Software Development in Full-Stack JavaScript_ course. Below, pages are organized by general topic and the day's lecture.
+This wiki serves to document and process what I learn in my final class at Code Fellows, a web development bootcamp in Seattle, WA. In this course (_Code 401: Advanced Software Development in Full-Stack JavaScript_), I'm learning to build full-stack applications in the JavaScript language. Here's a succinct description of what I'll be learning (from the [Code Fellows website](https://www.codefellows.org/courses/code-400/)): 
+> Students will learn to build full-stack applications. The first four weeks focus on building back-end web applications with Node.js. During weeks six through nine, students learn to build web apps with modern front-end libraries and frameworks. This course goes in depth into the core competencies of JavaScript, object-oriented programming, and functional programming. Students get hands-on practice in test-driven development with agile tools and best practices.
+
+Throughout this course, there are reading assignments covering to topics and tools relevant to the course content. To aide my learning/reading comprehension, I've created a short wiki page for each of these readings.
 
 ## Pre-work
 *3/17/2019*
