@@ -24,5 +24,5 @@ This wiki serves to document and process what I learn in my time at Code Fellows
 ### Class 04
 *3/21/2019*
 
-
+## Week 2
 
