@@ -1,5 +1,5 @@
 *Created 3/17/2019*
-## Topic summary
+## Summary
 Thinking "like a programmer" is much less about technical skill in a particular language and much more about attitude and a thoughtful approach to problem-solving. Here are several high-level take-aways from the articles linked below: 
 1. Know your priorities and **actually prioritize** them in your life. This should look like…
    - valuing your time *much* more than you do now,
