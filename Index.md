@@ -3,7 +3,7 @@ Written and maintained by [Billy Bunn](https://github.com/BillyBunn), JavaScript
 ## Purpose
 This wiki serves to document and process what I learn in my time at Code Fellows in the _Code 401: Advanced Javascript_ course. Below, pages are organized by general topic and the day's lecture.
 
-## Prework
+## Pre-work
 *3/17/2019*
 * [Solving programming problems](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Solving-programming-problems)
 * [Place a high value on your time](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Place-a-high-value-on-your-time)
