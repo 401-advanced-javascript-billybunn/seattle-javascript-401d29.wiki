@@ -20,43 +20,47 @@ Throughout this course, there are reading assignments covering to topics and too
 ### Week 2
 * HTTP and REST
 * Express
-* Data Modeling
+* REST and Data Modeling
 * API Server
 
 ### Week 3
 * Authentication
 * OAuth
 * Bearer Authorization
-* Access Control
+* Access Control (RBAC / ACL)
 
 ### Week 4
 * Event Driven Applications
-* Event Driven Applications
-* Socket.io
-* Socket.io Namespaces and Rooms
+* TCP Protocol
+* Socket.io - General
+* Socket.io - Namespaces and Rooms
 
 ### Week 5
 * Hash Tables
 
 ### Week 6
-* Component Based UI
+* React Basics and Component Based UI
 * React Testing and Deployment
 * Props and State
-* Component Composition
+* Routing and Composition
 
 ### Week 7
-* Application State
+* Redux / Application State
 * Dynamic Forms
 * Remote APIs
 * Remote CRUD
 
 ### Week 8
-
+* Context API
+* Login/Auth
+* Sockets
+* Sockets
 
 ### Week 9
-
-
-### Week 10
+* React Native
+* React Native
+* UI Frameworks
+* Web CMS
 
 
 
