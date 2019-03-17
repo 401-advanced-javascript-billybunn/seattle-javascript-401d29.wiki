@@ -8,7 +8,14 @@ This wiki serves to document and process what I learn in my final class at Code 
 Throughout this course, there are reading assignments covering to topics and tools relevant to the course content. To aide my learning/reading comprehension, I've created a short wiki page for each of these readings.
 
 ## Readings by Topic
-Week 1
+### Pre-work
+* [Engineering Topics](#)
+
+### Week 1
+### Week 1
+### Week 1
+### Week 1
+### Week 1
 ### Node Ecosystem
 ### Classes, Inheritance, Functional Programming
 ### Async
