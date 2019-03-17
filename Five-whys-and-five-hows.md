@@ -1,4 +1,4 @@
-Based on [Five Whys and Five Hows by Ron Bialek, Grace L. Duffy, and John W. Moran](http://asq.org/healthcare-use/why-quality/five-whys.html).
+_Based on [Five Whys and Five Hows by Ron Bialek, Grace L. Duffy, and John W. Moran](http://asq.org/healthcare-use/why-quality/five-whys.html)._
 
 ## Summary
 * The *Five Whys and Five Hows* technique was created by Sakichi Toyoda. 
