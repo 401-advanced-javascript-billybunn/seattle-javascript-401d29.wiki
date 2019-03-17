@@ -7,7 +7,7 @@ This wiki serves to document and process what I learn in my final class at Code 
 
 Throughout this course, there are reading assignments covering to topics and tools relevant to the course content. To aide my learning/reading comprehension, I've created a short wiki page for each of these readings.
 
-## Readings by Topic
+## Topics by Week
 ### Pre-work
 * [Engineering Topics](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Engineering-Topics)
 
