@@ -1,4 +1,4 @@
-### Readings by week:
+### Topics by week:
 * [Pre-work](#pre-work)
 * [Week 1](#week-1)
 * [Week 2](#week-2)
