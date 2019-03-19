@@ -3,7 +3,7 @@
   * [Engineering Topics](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Engineering-Topics)
 * [Week 1](#week-1)
   * [Node Ecosystem](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Node-Ecosystem)
-  * Classes, Inheritance, Functional Programming
+  * [Classes, Inheritance, Functional Programming](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Classes,-Inheritance,-Functional-Programming)
   * Async
   * Buffers
 * [Week 2](#week-2)
