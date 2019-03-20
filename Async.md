@@ -16,20 +16,17 @@ Note that ES6 does not include any built-in methods or keywords for private or s
 ---
 ## Resources
 ### Read
-* eloquent js - node (chapter 20)
-* about nodejs
-* just another guide to ES6
-* a gentle intro to tdd in js
-* getting started with nodeJS on travisCI
+* inheritance
+* ydkjs - objects
+* eloquent js - functional programming
+* functional programming in js - fcc
 ### Skim
-* about v8
-* node and es6 docs
-* about package.json
-* npm scripts as build tools
-* npm scripts docs
+* mdn new
+* mdn inheritance and prototype chain
+* mdn this
 ### Watch
-* TDD in JS
-* what is npm
+* javascript context tutorial
 * Bookmark
-* ES6 Features
-* npm docs
+* node error docs
+* mdn object prototype
+* mdn class
