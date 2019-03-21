@@ -14,7 +14,7 @@ Throughout this course, there are reading assignments covering to topics and too
 ### Week 1
 * [Node Ecosystem](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Node-Ecosystem)
 * [Classes, Inheritance, Functional Programming](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Classes,-Inheritance,-Functional-Programming)
-* Async
+* [Promises](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/promises)
 * Buffers
 
 ### Week 2
