@@ -4,8 +4,8 @@
 * [Week 1](#week-1)
   * [Node Ecosystem](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Node-Ecosystem)
   * [Classes, Inheritance, Functional Programming](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Classes,-Inheritance,-Functional-Programming)
-  * Async
-  * Buffers
+  * [Promises](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/promises)
+  * [Buffers](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/buffers)
 * [Week 2](#week-2)
 * [Week 3](#week-3)
 * [Week 4](#week-4)
