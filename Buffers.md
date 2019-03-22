@@ -31,6 +31,8 @@ To store data, computes have to convert the data into a binary representation. M
 
 So a **stream** of data means data moving from one point to another. 
 
+At the end of the day, buffers look kinda like arrays of binary data. You might see this data in ASCII hexidecimal format if you're converting text to a buffer.
+
 #### 
 
 
