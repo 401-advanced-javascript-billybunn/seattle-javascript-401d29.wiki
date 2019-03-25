@@ -19,7 +19,7 @@ Throughout this course, there are reading assignments covering to topics and too
 * [Linked Lists](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/linked-lists)
 
 ### Week 2
-* HTTP and REST
+* [HTTP and REST](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/HTTP-and-REST)
 * Express
 * REST and Data Modeling
 * API Server
