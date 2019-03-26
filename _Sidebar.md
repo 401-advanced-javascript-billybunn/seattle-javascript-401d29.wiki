@@ -8,6 +8,7 @@
   * [Buffers](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/buffers)
 * [Week 2](#week-2)
   * [HTTP and REST](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/HTTP-and-REST)
+  * [Express](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Express)
 * [Week 3](#week-3)
 * [Week 4](#week-4)
 * [Week 5](#week-5)
