@@ -2,7 +2,7 @@
 
 ### Read
 * [express routing](https://scotch.io/tutorials/learn-to-use-the-new-router-in-expressjs-4)
-* [express middleware]
+* [express middleware](https://www.tutorialspoint.com/expressjs/expressjs_middleware.htm)
 ### Watch
 * [express middleware explained](https://www.youtube.com/watch?v=9HOem0amlyg)
 ### Skim
