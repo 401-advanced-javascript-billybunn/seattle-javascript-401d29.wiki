@@ -32,17 +32,28 @@ There are three types of these table relations:
 * **Many-to-many** - multiple records in a table are connected to multiple records in another table (this might be a table that connects two tables together)
 
 #### NoSQL (MongoDB)
-MongoDB is the most popular NoSQL database. It gets its name from "humongous", as it's made to hold 
+When you hear "NoSQL", think "not a SQL database".
 
+MongoDB is the most popular NoSQL database. It gets its name from "humongous", as it's made to hold large amounts of data.
 
+##### Structure
+NoSQL databases don't use tables per say, but use **collections**. In each collection there are **documents**. These documents are often stored in a format like JSON. You could view these as similar to records (rows) in a SQL database, but there are some big differences. 
 
+The defining feature of a NoSQL database is that stored data (in documents) does **not** have to adhere to a pre-defined schema. You can have documents in the same collection that don't have the same fields. 
 
+Because of this, there are no real relations between collections. You could create some relationships yourself, but this would mean updating the data in each collection affected. 
 
+NoSQL databases are very flexible and good at storing lots of data and performing multiple reads from its collections. However, this can be a big disadvantage for some use cases, especially when you need some relationships between datasets and must update documents in the database in multiple places.
 
+### Conclusion
+There is no definitive "right" or "wrong" answer to "SQL or NoSQL?"; it all depends on the use case and what would serve your application best. 
 
+SQL databases are great for storing data with predictable fields and if you need strong relationships between records across tables. You can rely on your schema to know that each record will have certain pieces of data. But there are some limitations when it comes to scaling SQL databases in large applications and they are slower to store/read large amounts of data than NoSQL databases.
 
+NoSQL databases are great for flexibly storing pieces of data that may not have data for each field. And they can be very fast at reading and storing such data. 
+However, because there are no relations between documents stored in a NoSQL database, it is not best for updating data across multiple collections. You have no schema to restrict what you store, but you can't be sure of the fields that are included in each record. 
 
-
+In very large projects, you will typically see both SQL and NoSQL databases used to leverage their strengths.
 
 ---
 ## Resources
