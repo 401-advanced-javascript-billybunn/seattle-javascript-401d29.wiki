@@ -10,6 +10,7 @@
   * [HTTP and REST](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/HTTP-and-REST)
   * [Express](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Express)
   * [Data Modeling](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Data-Modeling)
+  * [API Server](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/API-Server)
 * [Week 3](#week-3)
 * [Week 4](#week-4)
 * [Week 5](#week-5)
