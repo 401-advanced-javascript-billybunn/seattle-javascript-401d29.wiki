@@ -22,7 +22,7 @@ Throughout this course, there are reading assignments covering to topics and too
 * [HTTP and REST](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/HTTP-and-REST)
 * [Express](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Express)
 * [Data Modeling](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Data-Modeling)
-* API Server
+* [API Server](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/API-Server)
 
 ### Week 3
 * Authentication
