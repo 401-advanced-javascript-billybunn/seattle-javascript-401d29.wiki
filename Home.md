@@ -25,7 +25,7 @@ Throughout this course, there are reading assignments covering to topics and too
 * [API Server](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/API-Server)
 
 ### Week 3
-* Authentication
+* [Authentication](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Authentication)
 * OAuth
 * Bearer Authorization
 * Access Control (RBAC / ACL)
