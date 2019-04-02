@@ -12,6 +12,7 @@
   * [Data Modeling](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Data-Modeling)
   * [API Server](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/API-Server)
 * [Week 3](#week-3)
+  * [Authentication](https://github.com/401-advanced-javascript-billybunn/seattle-javascript-401d29/wiki/Authentication)
 * [Week 4](#week-4)
 * [Week 5](#week-5)
 * [Week 6](#week-6)
