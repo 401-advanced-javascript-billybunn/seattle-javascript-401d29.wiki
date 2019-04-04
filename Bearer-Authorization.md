@@ -13,16 +13,27 @@ So with Basic, we send `username:password` base64 encoded in the HTTP Authorizat
 Bearer authorization also uses data sent in the Authorization header, but this time uses a **token** instead of encoded ID/password info. 
 > `Authorization: Bearer ds;alkfja;dlkmjka`
 
-A **token** is 
+A **token** is like a physical key. **Anyone** can use the key to unlock a lock; the lock doesn't care who's using it, just that it's the right key. These keys can be passed between people so different people can unlock the same lock. 
+
+Similarly, tokens can give certain access to any computer/server who holds them (uses them in in the header of a HTTP request), like signing in to a website. The service you're signing into doesn't care who you are, just that your request has a valid token (key).
+
+**JWT** stands for **JSON Web Token**, which is a specific type of token and widely used. JWTs are self-describing and have a 3-part structure: header, body, & signature. The bearer token article linked below puts it this way: 
+> The header describes how to interpret the rest of the token, hence the self-describing property. The body contains JSON data, and the signature provides integrity for the header and the body. This structure allows the authenticating service to operate without state as everything needed to interpret the token is encoded inside it.
+> 
+> In general, being self-descriptive is by not a requirement for bearer tokens; it is, however, very convenient. These tokens can be opaque, i.e. a random string of characters, and carry absolutely no encoded information. In this case, they are meaningless to everyone except the party who issued it.
+
+
 
 
 ---
-###
+### Found resources
 * [RESTful Authentication Basics](https://blog.restcase.com/restful-api-authentication-basics/)
 * [Encoding vs. Encryption vs. Hashing vs. Obfuscation](https://danielmiessler.com/study/encoding-encryption-hashing-obfuscation/)
 * [The Web API Authentication guide, Bearer tokens](https://www.securitydrops.com/bearer-tokens/)
-### Read
+
+### Assigned
+#### Read
 * [intro to jwt](https://jwt.io/introduction/)
 * [are jwts secure?](https://stackoverflow.com/questions/27301557/if-you-can-decode-jwt-how-are-they-secure)
-### Bookmark
+#### Bookmark
 * [jsonwebtoken docs](https://www.npmjs.com/package/jsonwebtoken)
