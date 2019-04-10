@@ -11,7 +11,7 @@ TCP deals in data **packets**, which it transfers over the connection.
 
 
 ### Read
-* TCP Explained What is TCP
+* [TCP Explained What is TCP](https://www.lifewire.com/tcp-transmission-control-protocol-3426736)
 ### Skim
 * Build a TCP Server (code only)
 ### Bookmark
